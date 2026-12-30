@@ -1,3 +1,5 @@
+package CAR;
+
 public class Car {
    private String carName;
    private int carPrice;
